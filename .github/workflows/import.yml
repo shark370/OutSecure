@@ -1,0 +1,29 @@
+name: Import verified source
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    if: github.actor == 'shark370'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify archive and source tree before publishing
+        run: |
+          set -eu
+          echo '6f0b655ef5c168a1402b648ff866c689712486aa858d2a2e31347bb6b3c28c26  women-safety.zip' | sha256sum -c -
+          unzip -oq women-safety.zip
+          git rm women-safety.zip
+          git add -f -- .
+          export GIT_INDEX_FILE="$RUNNER_TEMP/source.idx"
+          git add -f -- . ':!.github'
+          test "$(git write-tree)" = 'd5810bc1c6b33315ef5ddd823a0bac13b6be3c90'
+          unset GIT_INDEX_FILE
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish verified project source and configuration files'
+          git push origin HEAD:main
