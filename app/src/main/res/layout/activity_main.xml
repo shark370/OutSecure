@@ -1,0 +1,111 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#040101">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <!-- Greeting TextView -->
+
+        <!-- Profile Button -->
+
+        <!-- Send SOS Button -->
+
+        <Button
+            android:id="@+id/buttonProfile"
+            android:layout_width="107dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="126dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/rectangle_button"
+            android:backgroundTint="#F4F0E9"
+            android:gravity="center"
+            android:text="👩🏻‍🦰"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/greetingTextView"
+            android:layout_width="211dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-44dp"
+            android:layout_marginRight="60dp"
+            android:gravity="center"
+            android:text="User"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="italic"
+            android:singleLine="true"
+            android:ellipsize="end" />
+
+        <Button
+            android:id="@+id/buttonSOS"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="#CC2B52"
+            android:text="Send SOS"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <!-- Call Emergency Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonCall"
+            android:layout_width="wrap_content"
+            android:layout_height="70dp"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="#CC2B52"
+            android:text="Open Dialer"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <!-- Call Home Button -->
+<!--        <com.google.android.material.button.MaterialButton-->
+<!--            android:id="@+id/buttonCallHome"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="70dp"-->
+<!--            android:layout_marginTop="16dp"-->
+<!--            android:backgroundTint="#CC2B52"-->
+<!--            android:text="Call Home"-->
+<!--            android:textColor="#FFFFFF"-->
+<!--            android:textStyle="bold"-->
+<!--            android:gravity="center" />-->
+
+        <!-- "I'm Safe" Button -->
+        <Button
+            android:id="@+id/buttonImSafe"
+            android:layout_width="wrap_content"
+            android:layout_height="70dp"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="#43CE64"
+            android:text="I'm Safe"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <!-- About Button (Question Mark) -->
+        <ImageButton
+            android:id="@+id/buttonAbout"
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="50dp"
+            android:background="#BAE2E1"
+            android:contentDescription="About"
+            android:src="@android:drawable/ic_menu_help"
+            android:textColor="#B31111" />
+
+    </LinearLayout>
+
+</ScrollView>
