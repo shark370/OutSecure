@@ -2,6 +2,16 @@
 
 An Android project built with Java and XML. Users can save trusted contacts locally, send location links by SMS and call the first contact during an SOS. The main dialer button opens the phone keypad. A separate screen provides emergency service shortcuts.
 
+![Android](https://img.shields.io/badge/Android-143453?style=flat-square) ![Java](https://img.shields.io/badge/Java-006D77?style=flat-square) ![XML](https://img.shields.io/badge/XML-3155A6?style=flat-square)
+
+## Layout preview
+
+Android layout walkthrough based on the XML resources. These are illustrations. No SMS messages or calls were sent.
+
+[View the short walkthrough (MP4)](demo.mp4) · [Open the second view](detail.png)
+
+![Women Safety layout illustration](preview.png)
+
 ## Run in Android Studio
 
 1. Open this directory in Android Studio with JDK 17 and Android SDK 34 installed.
