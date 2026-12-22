@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "womensafety"
+rootProject.name = "OutSecure"
 include(":app")
  

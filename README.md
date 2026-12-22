@@ -1,4 +1,4 @@
-# Women Safety
+# OutSecure
 
 An Android project built with Java and XML. Users can save trusted contacts locally, send location links by SMS and call the first contact during an SOS. The main dialer button opens the phone keypad. A separate screen provides emergency service shortcuts.
 
@@ -10,7 +10,7 @@ Android layout walkthrough based on the XML resources. These are illustrations. 
 
 [View the short walkthrough (MP4)](demo.mp4) · [Open the second view](detail.png)
 
-![Women Safety layout illustration](preview.png)
+![OutSecure layout illustration](preview.png)
 
 ## Run in Android Studio
 
