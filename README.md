@@ -16,4 +16,4 @@ This is a student prototype. Location fixes, SMS delivery and calls depend on de
 
 ## Project maintainer
 
-[Nitesh Arjun Patel](https://github.com/shark370) maintains this version of the app.
+[Nitesh Patil](https://github.com/shark370) maintains this version of the app.
