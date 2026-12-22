@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">WomenSafety</string>
+    <string name="app_name">OutSecure</string>
     <string name="emergency_location_message">My current location is: https://maps.google.com/?q=%1$s,%2$s</string>
     <string name="sos_alert_message">SOS Alert! Name: %1$s, Age: %2$s, Blood Group: %3$s. Location: %4$s</string>
     <string name="sms_sent">SMS sent to %1$s</string>
@@ -23,7 +23,7 @@
         <item>O-</item>
     </string-array>
 
-    <string name="appname">Women Safety</string>
+    <string name="appname">OutSecure</string>
     <string name="hello_world">Hello World!</string>
     <string name="enter_your_full_name">Enter your full name</string>
     <string name="enter_your_age">Enter your age</string>
