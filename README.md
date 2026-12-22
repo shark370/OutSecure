@@ -14,6 +14,6 @@ SOS can send real messages and place calls. Use an emulator for the initial walk
 
 This is a student prototype. Location fixes, SMS delivery and calls depend on device permissions and connectivity. The app cannot guarantee help or message delivery.
 
-## Credits
+## Project maintainer
 
-The original app credits Harshal Suryawanshi, Tanuja Patil and Shreya Maluche on the emergency information screen.
+[Nitesh Arjun Patel](https://github.com/shark370) maintains this version of the app.
